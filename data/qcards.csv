@@ -1,0 +1,39 @@
+﻿Question,Answer,Category
+Which Dockerfile keyword documents that the container listens on a specified network port(s) at runtime?,EXPOSE,short-answer
+When should you use bind volumes?,1. When you need to store data outside of the docker managed area. 2. When you need to share data between the host and container.,short-answer
+When should you use named volumes?,When you need persistant data but don't care where it is stored.,short-answer
+Give 3 use cases for VMs.,1. Server Consolidation 2. Development Environment 3. Legacy Environment,short-answer
+Apache Mesos and Docker Swarm are examples of?,Container Orchestration Tools,short-answer
+What is the difference between RUN and CMD keywords in a Dockerfile?,"The core difference is when the commands are executed: RUN executes during the image build process, while CMD specifies the default command when a container is started from that image",short-answer
+What is a good base image to use for a flask app?,python:3.x-slim,short-answer
+Can any docker container be run on any operating system?,"No, a Docker container cannot run on just any operating system natively. Containers are not full virtual machines; instead, they share the host operating system's kernel. Therefore, a container must be compatible with the underlying kernel of the machine it is running on.",short-answer
+A Kubernettes POD is the  ____ ____ ____ in Kubernettes.,A kubernettes POD is the smallest deployable unit in Kubernettes,fill-in-the-blank
+"A Kubernettes POD hosts one or more containers sharing ____, ____, and ____.","Network, storage, and lifecycle.",fill-in-the-blank
+Give a GCP command to ssh into a vm gcelab2 in the zone us-central1-a.,gcloud comput ssh gcelab2 --zone=us-central1-a,command
+Give a Docker command to open a (bash) shell inside a container called my_container.,docker exec -ti my_container /bin/bash,command
+"Give a Kubernettes command to open a bash shell inside of a container called my_container, that lives inside of a Kubernettes pod called my_pod",kubectl exec my_pod --stdin --tty --c my_container -- /bin/bash,command
+True or False: Pods within a deployment are essentially identical?,TRUE,true-or-false
+How can you increase the number of pods in a kubernetes deployment?,"Using the Kubernettes ""scale"" command to increase the number of replicas. ",short-answer
+Give a command to increase the number of pods in a deployment (my_app) to 5. ,kubectl scale deployment my_app --replicas=5,command
+Give 3 Label best practices,1. Clear and Consistent Labelling. 2. Avoid Overlabelling. 3. Use for Affinity and Anti-Affinity.,short-answer
+True or False: A deployment may contain more than one cluster.,"False. The opposite is true, a cluster may contain more than one deployment.",true-or-false
+Give a Docker command to delete a docker container my_container.,docker rm my_container,command
+What flag should you specify when deleting a docker container to delete the container even if it is running. ,"""-f""",short-answer
+Give a Docker command to list details about a container my_container.,docker inspect my_container,command
+Give a Docker command to view the log files on a container my_container.,docker logs my_container,command
+Give a Docker command to stream the log file on a container my_container.,docker logs -f my_container,command
+What does the Dockerfile keyword RUN do?,RUN executes commands in a new layer on top of the current image and commit the results during the image build process.,short-answer
+This Dockerfile keyword is similar to COPY but adds the ability to handle remote URLS and tar extraction.,ADD,short-answer
+What does the Dockerfile keyword VOLUME do?,VOLUME creates a mount point to access and store persistent data.,short-answer
+Can VOLUME be used to specify a tmpfs mount point in a Dockerfile? ,"No it can not, it is only used for persistant (disk) storage.",short-answer
+Name 2 container isolation mechanisms and what they are used for.,"1. Namespaces. They provide isolated workspaces (including process tress, network interfaces, and file systems) within the same host OS, ensuring containers don't interfere with eachother. 2. Resource Management. (similar to cgroups in Linux) tools to allocate and limite resources like CPU memory and IO. Ensuring fair usage and preventing resource hogging by any single container. ",short-answer
+Give a command inside a Dockerfile to make it run a python app called app.py whenever the container starts.,"CMD [""python"", ""app.py""]",command
+What are the 4 main types of cloud-deployment models.,1. Public 2. Private. 3. Hybrid 4. Community,short-answer
+Define Containerization.,"Containerization is the process of encapsulating an application and its evnironment to ensure consistency across multiple development, staging, and production environments. ",short-answer
+Give the docker command to list all containers (even ones that aren't currently running).,docker ps -a ,command
+Give the docker to list all images.,docker images,command
+Give a Docker command to connect a container my_container to a network my_bridge_network,docker network connect my_bridge_network my_container,command
+What are two ways to add a label to a Kubernettes pod?,1. kubectl label pods my_pod 'my_key=my_value' 2. Specify the new label inside the pods my_pod.yaml file and then use kubectl apply-f pods/my_pod.yaml,short-answer
+These 2 built in Docker network modes do not allow port forwarding. ,1. Host Network 2. None (network),short-answer
+The 3 types of Docker volumes are…,1. Named Volumes 2. Bind Volumes (Bind Mounts) 3. TMPFS mounts,short-answer
+What does the acronym IAM stand for in cloud IAM?,Identity and Access Management,short-answer

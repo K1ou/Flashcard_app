@@ -1,0 +1,262 @@
+/* ── Login Screen ── */
+
+.login-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  gap: 16px;
+  text-align: center;
+}
+
+.login-screen h1 {
+  font-size: 2rem;
+}
+
+.google-btn {
+  margin-top: 8px;
+}
+
+/* ── App Shell ── */
+
+.app {
+  padding: 24px 0 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.btn-logout {
+  font-size: 13px;
+  padding: 4px 12px;
+}
+
+/* ── Category Filter ── */
+
+.category-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-cat {
+  font-size: 13px;
+  padding: 6px 14px;
+}
+
+.btn-cat.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+/* ── Progress Bar ── */
+
+.progress-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.progress-track {
+  flex: 1;
+  height: 8px;
+  background: var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.progress-label {
+  font-size: 13px;
+  white-space: nowrap;
+  color: var(--text);
+}
+
+/* ── Flashcard ── */
+
+.flashcard {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.flashcard-category {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--accent);
+  background: var(--accent-bg);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.flashcard-face {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.flashcard-question p {
+  font-size: 1.2rem;
+  color: var(--text-h);
+  line-height: 1.6;
+}
+
+.answer-text {
+  font-size: 1.05rem;
+  color: var(--text-h);
+}
+
+.answer-form {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.answer-form input {
+  flex: 1;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-family: var(--sans);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text-h);
+  outline: none;
+}
+
+.answer-form input:focus {
+  border-color: var(--accent);
+}
+
+.result {
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 8px 16px;
+  border-radius: var(--radius);
+}
+
+.result-correct {
+  color: var(--green);
+  background: var(--green-bg);
+}
+
+.result-incorrect {
+  color: var(--red);
+  background: var(--red-bg);
+}
+
+.btn-next {
+  margin-top: 4px;
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.btn-next:hover {
+  background: var(--accent-hover);
+}
+
+.done-msg {
+  text-align: center;
+  font-style: italic;
+  color: var(--text);
+}
+
+/* ── Simulate Users Panel ── */
+
+.simulate-panel {
+  margin-top: 16px;
+  padding: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-simulate {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  font-size: 15px;
+  padding: 10px 24px;
+}
+
+.btn-simulate:hover {
+  background: var(--accent-hover);
+}
+
+.simulate-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.simulate-host {
+  font-family: var(--mono);
+  font-size: 14px;
+  background: var(--accent-bg);
+  padding: 6px 12px;
+  border-radius: var(--radius);
+  color: var(--text-h);
+}
+
+/* ── Pod Indicator ── */
+
+.pod-indicator {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text);
+  opacity: 0.7;
+}
+
+.pod-hostname {
+  font-family: var(--mono);
+  font-weight: 600;
+  color: var(--text-h);
+}
